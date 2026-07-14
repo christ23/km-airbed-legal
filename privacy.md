@@ -1,3 +1,6 @@
+---
+title: KM-Airbed Privacy Policy
+---
 # KM-Airbed Privacy Policy (Google Play Global Version)
 **Last Updated**: July 13, 2026
 
